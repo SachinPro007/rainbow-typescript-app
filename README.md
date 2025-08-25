@@ -12,9 +12,9 @@ A dynamic web application that changes the color of all elements with a single c
 
 ## Live Demo
 
-Check out the live demo: [GitHub Pages Link](#)
+Check out the live demo: [GitHub Pages Link](#https://rainbow-typescript-app.vercel.app/)
 
-![TypeScript Color Changer](screenshot.png)
+![TypeScript Color Changer](/src/assets/typescript-color-changer.png)
 
 ## Technologies Used
 
