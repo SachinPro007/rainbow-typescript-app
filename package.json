@@ -1,16 +1,16 @@
 {
-  "name": "parcel-ts",
+  "name": "ts-color-changer",
   "version": "1.0.0",
-  "description": "",
+  "description": "🎨 A dynamic web application that randomly changes colors of all elements with a single click",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "(npx parcel ./index.html) & npx parcel watch ./index.html"
+    "start": "parcel serve index.html",
+    "build": "parcel build index.html --public-url ./",
+    "clean": "rm -rf dist .parcel-cache"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
+  "keywords": ["typescript", "parcel", "color-changer", "webapp"],
+  "author": "Sachin Sehrawat",
+  "license": "MIT",
+  "devDependencies": {
     "parcel": "^2.15.4"
   }
 }
